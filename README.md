@@ -1,6 +1,6 @@
 # Real-Time Smart City Monitoring System
 
-City Analytihcs UrbanPulse is a distributed system designed to monitor urban dynamics in real-time. Using a microservices-inspired architecture, the project simulates various smart sensors (Traffic, Speed, Surveillance) that communicate via RabbitMQ to provide a centralized command center for city authorities.
+City Analytihcs is a distributed system designed to monitor urban dynamics in real-time. Using a microservices-inspired architecture, the project simulates various smart sensors (Traffic, Speed, Surveillance) that communicate via RabbitMQ to provide a centralized command center for city authorities.
 
 ## Key Features
 
